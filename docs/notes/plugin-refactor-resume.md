@@ -81,7 +81,7 @@ In suggested resolution order. Construct a fresh task list from this section at 
 9. **Update follow-ups note.** Audit `docs/notes/crucible-follow-ups-flagged-by-the-review-loop.md`; some items may be superseded by the plugin layout. [was #35]
 10. **Journal entry.** Use the `journaling` skill — dated entry under `docs/journal/` capturing the refactor: what shifted, why, what remains. [was #36]
 11. **Tag v0.2.0 release.** Bump `CRUCIBLE_VERSION` (crucible.sh) and `version` (plugin.json) to `0.2.0` together. Follow the `CLAUDE.md` release-bump checklist. Push origin main and the tag. [was #37]
-12. **Downstream — audit the crucible wiki** at `github.com/marklauter/crucible/wiki`. Installation page should mention `/plugin install crucible@msl.armory.crucible` alongside the curl method. Separate git repo from this one; not blocking the refactor's done state. [was #38]
+12. **Downstream — audit the crucible wiki** at `github.com/msl-armory/crucible/wiki`. Installation page should mention `/plugin install crucible@msl.armory.crucible` alongside the curl method. Separate git repo from this one; not blocking the refactor's done state. [was #38]
 
 ## Decisions captured
 

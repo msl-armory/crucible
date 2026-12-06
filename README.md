@@ -1,9 +1,9 @@
-[![tests](https://github.com/marklauter/crucible/actions/workflows/tests.yml/badge.svg)](https://github.com/marklauter/crucible/actions/workflows/tests.yml)
+[![tests](https://github.com/msl-armory/crucible/actions/workflows/tests.yml/badge.svg)](https://github.com/msl-armory/crucible/actions/workflows/tests.yml)
 [![bash](https://img.shields.io/badge/bash-4%2B-blue?logo=gnubash)](https://www.gnu.org/software/bash/)
 [![claude code](https://img.shields.io/badge/Claude%20Code-plugin-d97757?logo=anthropic)](https://docs.claude.com/en/docs/claude-code/plugins)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-![MSL Armory](https://raw.githubusercontent.com/marklauter/crucible/main/images/msl.armory.small.png "MSL Armory")
+![MSL Armory](https://raw.githubusercontent.com/msl-armory/crucible/main/images/msl.armory.small.png "MSL Armory")
 
 # crucible
 
@@ -47,26 +47,26 @@ bash crucible.sh --ascii          # use ok/FAIL/skip markers instead of ✓/✗/
 As a Claude Code plugin (primary) — installs the runner alongside the skills that teach an agent to author and operate it:
 
 ```text
-/plugin marketplace add marklauter/crucible
+/plugin marketplace add msl-armory/crucible
 /plugin install crucible@msl.armory.crucible
 ```
 
 As a standalone script — copy or `curl` `plugins/crucible/crucible.sh` into your repo and invoke it directly:
 
 ```bash
-curl -O https://raw.githubusercontent.com/marklauter/crucible/main/plugins/crucible/crucible.sh
+curl -O https://raw.githubusercontent.com/msl-armory/crucible/main/plugins/crucible/crucible.sh
 bash crucible.sh tests/
 ```
 
 ## Documentation
 
-The full docs live in the [crucible wiki](https://github.com/marklauter/crucible/wiki):
+The full docs live in the [crucible wiki](https://github.com/msl-armory/crucible/wiki):
 
-- [Installation](https://github.com/marklauter/crucible/wiki/Installation) — Linux, macOS, Windows.
-- [Your first test](https://github.com/marklauter/crucible/wiki/Your-first-test) — walkthrough for new adopters.
-- [Reference](https://github.com/marklauter/crucible/wiki/Test-file-conventions) — conventions, assertions, the `run` helper, flow control, flags, environment, exit codes, gotchas.
-- [Recipes](https://github.com/marklauter/crucible/wiki/Recipes) — patterns by scenario: testing a CLI, asserting on stderr, skipping on missing deps, testing non-zero exits, fixtures.
-- [Out of scope](https://github.com/marklauter/crucible/wiki/Out-of-scope) — what crucible deliberately leaves out, and why.
+- [Installation](https://github.com/msl-armory/crucible/wiki/Installation) — Linux, macOS, Windows.
+- [Your first test](https://github.com/msl-armory/crucible/wiki/Your-first-test) — walkthrough for new adopters.
+- [Reference](https://github.com/msl-armory/crucible/wiki/Test-file-conventions) — conventions, assertions, the `run` helper, flow control, flags, environment, exit codes, gotchas.
+- [Recipes](https://github.com/msl-armory/crucible/wiki/Recipes) — patterns by scenario: testing a CLI, asserting on stderr, skipping on missing deps, testing non-zero exits, fixtures.
+- [Out of scope](https://github.com/msl-armory/crucible/wiki/Out-of-scope) — what crucible deliberately leaves out, and why.
 
 ## Why another one
 

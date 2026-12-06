@@ -6,8 +6,8 @@
     "name": "MSL"
   },
   "license": "MIT",
-  "homepage": "https://github.com/marklauter/crucible/wiki",
-  "repository": "https://github.com/marklauter/crucible",
+  "homepage": "https://github.com/msl-armory/crucible/wiki",
+  "repository": "https://github.com/msl-armory/crucible",
   "keywords": [
     "claude-code",
     "bash",
