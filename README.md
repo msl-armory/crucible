@@ -76,3 +76,9 @@ The full docs live in the [crucible wiki](https://github.com/msl-armory/crucible
 - DSL — bats tests use `@test "name" { ... }`, which is parsed and rewritten before execution. Crucible tests are real bash functions — `bash -n` lints them, `set -x` debugs them, and `grep` finds them like any other shell code.
 
 Crucible keeps the parts of bats that earn their keep — file/function naming, per-test subshell isolation, lightweight assertions, first-class stdout/stderr capture via `run` — and drops the DSL.
+
+## Contributing
+
+[CONTRIBUTING](https://github.com/msl-armory/crucible/blob/main/CONTRIBUTING.md) says how to build and test crucible, and what a pull request needs. Report a vulnerability privately, as [SECURITY](https://github.com/msl-armory/crucible/blob/main/SECURITY.md) describes.
+
+[ARCHITECTURE](https://github.com/msl-armory/crucible/blob/main/ARCHITECTURE.md) explains how the parts fit together. [GOVERNANCE](https://github.com/msl-armory/crucible/blob/main/GOVERNANCE.md) says how decisions are made, and [ACCESSIBILITY](https://github.com/msl-armory/crucible/blob/main/ACCESSIBILITY.md) says how to report a barrier. Everyone who takes part follows the [code of conduct](https://github.com/msl-armory/crucible/blob/main/CODE_OF_CONDUCT.md).
